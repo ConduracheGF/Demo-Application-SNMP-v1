@@ -1,0 +1,27 @@
+asn1 
+
+reglare interfata set - get
+REZOLVAT:   cand dau get, get_next butonul revine la choose option,
+
+cand dau pe butonul de set value din set se revine la choose option
+REZOLVAT:   acum cand fac orice cerere va aparea butonul de choose option la finalizarea executiei cererii
+PROBLEMA:   cand dau pe set dar uit ce valoare sa pun si dau pe get in loc de set, nu mi se schimba inapoi in choose option
+REZOLVAT:   la apasarea din set pe get, se trece inapoi la choose option
+
+cand dai un set scoate la baterie doua valori, de ramas una
+REZOLVAT:   apare doar o valoare si acum se poate schimba la orice numar
+PROBLEMA:   nu apar trapuri pentru nici o valoare setata
+REZOLVAT:   am modificat. toate seturile au loc, acum se trimit trapurile
+
+la geturi sa apara low & high boundary, toate
+REZOLVAT:   s-au facut aparitia bounderelor la cererea unui get, si nu apar conflicte cu setul
+
+
+de folosit mib ul intr-o structura
+REZOLVAT:   s-a folosit mibul in resolve_set/resolve_get/resolve_get_next pentru 
+            creearea unor pdu uri conforme standardului si utilizarea corespunzatoare
+PROBLEMA:   acceasi problema cu trapuri ca nu se trimit, trebuie reglat din agent actualizarea pragurilor, nu se face
+REZOLVAT:   la set acum se salveaza, si se trimit si trapurile
+
+
+daca dau ctrl c din agent sa iasa dispara din manager
